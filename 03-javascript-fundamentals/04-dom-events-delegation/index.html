@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS - DOM, Events &amp; Delegation</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h1>DOM Manipulation &amp; Event Delegation</h1>
+      <div class="row">
+        <input id="itemInput" type="text" placeholder="Add a topic..." />
+        <button id="addBtn" type="button">Add</button>
+      </div>
+      <ul id="topicList">
+        <li><span>Semantic HTML</span><button class="remove" type="button">Remove</button></li>
+        <li><span>Event Delegation</span><button class="remove" type="button">Remove</button></li>
+      </ul>
+      <p id="log" aria-live="polite">Click an item or Remove button.</p>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
