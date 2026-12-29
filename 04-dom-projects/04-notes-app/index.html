@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notes App</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Quick Notes</h1>
+      <form id="noteForm">
+        <input id="noteTitle" type="text" placeholder="Note title" required />
+        <textarea id="noteBody" rows="3" placeholder="Write your note..." required></textarea>
+        <button type="submit">Save Note</button>
+      </form>
+      <section id="notesGrid" class="grid" aria-live="polite"></section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
