@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS 01 - Selectors, Colors, Typography &amp; Box Model</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1 id="page-title">CSS Selectors &amp; Box Model</h1>
+      <p class="lead">Demonstrates element, class, ID, attribute, and descendant selectors.</p>
+
+      <section class="box-demo" aria-label="Box Model Comparison">
+        <div class="box content-box">
+          <h2>content-box</h2>
+          <p>Width = 240px + padding + border</p>
+        </div>
+        <div class="box border-box">
+          <h2>border-box</h2>
+          <p>Total width stays 240px including padding &amp; border</p>
+        </div>
+      </section>
+
+      <section class="positioning-demo">
+        <h2>CSS Positioning</h2>
+        <div class="position-stage">
+          <div class="badge">position: absolute</div>
+          <p>Inside a <code>position: relative</code> container.</p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
