@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>02 - Accessible HTML Tables</title>
+  </head>
+  <body>
+    <main>
+      <h1>Accessible Tables Example</h1>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <caption>CSE-18 Frontend Curriculum Schedule</caption>
+        <thead>
+          <tr>
+            <th scope="col">Week</th>
+            <th scope="col">Module</th>
+            <th scope="col">Core Skills</th>
+            <th scope="col">Hours</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">1</th>
+            <td>HTML5</td>
+            <td>Semantics, Forms, Tables, Accessibility</td>
+            <td>6</td>
+          </tr>
+          <tr>
+            <th scope="row">2</th>
+            <td>CSS3</td>
+            <td>Box Model, Flexbox, Grid, Media Queries</td>
+            <td>8</td>
+          </tr>
+          <tr>
+            <th scope="row">3</th>
+            <td>JavaScript</td>
+            <td>DOM, Events, Storage, Async/Fetch</td>
+            <td>10</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <th scope="row" colspan="3">Total Study Hours</th>
+            <td>24</td>
+          </tr>
+        </tfoot>
+      </table>
+    </main>
+  </body>
+</html>
