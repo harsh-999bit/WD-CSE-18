@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>04 - Media, Iframes &amp; Accessibility</title>
+  </head>
+  <body>
+    <a href="#main-content">Skip to main content</a>
+    <main id="main-content">
+      <h1>HTML5 Media, Iframes &amp; Accessibility</h1>
+
+      <section aria-labelledby="audio-heading">
+        <h2 id="audio-heading">Audio Element</h2>
+        <audio controls>
+          <source src="sample.mp3" type="audio/mpeg" />
+          Your browser does not support the HTML5 audio element.
+        </audio>
+      </section>
+
+      <section aria-labelledby="video-heading">
+        <h2 id="video-heading">Video Element</h2>
+        <video controls width="480" poster="https://placehold.co/480x270/0f172a/ffffff?text=Video+Poster">
+          <source src="sample.mp4" type="video/mp4" />
+          Your browser does not support the HTML5 video element.
+        </video>
+      </section>
+
+      <section aria-labelledby="iframe-heading">
+        <h2 id="iframe-heading">Embedded Iframe (Sandboxed)</h2>
+        <iframe
+          title="Example embedded documentation frame"
+          srcdoc="<h3>Sandboxed Iframe Content</h3><p>Always include a <strong>title</strong> and <code>sandbox</code> attribute on iframes.</p>"
+          sandbox
+          width="480"
+          height="120"
+        ></iframe>
+      </section>
+
+      <section aria-labelledby="a11y-heading">
+        <h2 id="a11y-heading">Accessibility Checklist</h2>
+        <ul>
+          <li>Always declare <code>lang="en"</code> on <code>&lt;html&gt;</code>.</li>
+          <li>Provide meaningful <code>alt</code> text for informative images.</li>
+          <li>Associate every <code>&lt;input&gt;</code> with a matching <code>&lt;label for=""&gt;</code>.</li>
+          <li>Maintain logical heading hierarchy (<code>h1</code> &rarr; <code>h2</code> &rarr; <code>h3</code>).</li>
+          <li>Use <code>aria-label</code> / <code>aria-labelledby</code> for landmarks and icon buttons.</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
