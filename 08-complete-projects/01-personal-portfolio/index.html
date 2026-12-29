@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Portfolio — WD-CSE-18</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a class="brand" href="#">Harsh.dev</a>
+      <nav aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button id="themeBtn" type="button" aria-label="Toggle color theme">Theme</button>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h1>Building Clean, Fast Frontend Experiences</h1>
+        <p>Semantic HTML5, responsive CSS3, and modular vanilla JavaScript.</p>
+      </section>
+
+      <section id="projects">
+        <div class="section-head">
+          <h2>Selected Projects</h2>
+          <div id="filterBar" class="filters">
+            <button data-cat="all" class="active" type="button">All</button>
+            <button data-cat="api" type="button">API</button>
+            <button data-cat="ui" type="button">UI</button>
+          </div>
+        </div>
+        <div id="projectGrid" class="grid"></div>
+      </section>
+
+      <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <form id="contactForm">
+          <input id="cName" type="text" placeholder="Your name" required />
+          <input id="cEmail" type="email" placeholder="Your email" required />
+          <textarea id="cMsg" rows="3" placeholder="Tell me about your project" required></textarea>
+          <button type="submit">Send Message</button>
+          <p id="cStatus" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
