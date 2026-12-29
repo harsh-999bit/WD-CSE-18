@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-commerce Frontend UI</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>ShopFront</h1>
+      <div class="controls">
+        <input id="searchInput" type="search" placeholder="Search products..." />
+        <select id="categorySelect" aria-label="Filter by category">
+          <option value="all">All Categories</option>
+          <option value="electronics">Electronics</option>
+          <option value="office">Office</option>
+        </select>
+        <span class="cart-badge">Cart: <strong id="cartCount">0</strong> (<span id="cartTotal">$0.00</span>)</span>
+      </div>
+    </header>
+    <main class="container">
+      <section id="catalog" class="grid"></section>
+      <aside class="cart-panel">
+        <h2>Your Cart</h2>
+        <ul id="cartItems"></ul>
+        <button id="clearCart" type="button">Clear Cart</button>
+      </aside>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
