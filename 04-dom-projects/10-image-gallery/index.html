@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Gallery &amp; Lightbox</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Responsive Image Gallery</h1>
+      <div class="gallery" id="gallery">
+        <button class="thumb" data-title="Mountain Sunrise" data-src="https://placehold.co/800x500/0f172a/38bdf8?text=Mountain+Sunrise">
+          <img src="https://placehold.co/400x260/0f172a/38bdf8?text=Mountain+Sunrise" alt="Mountain Sunrise" />
+        </button>
+        <button class="thumb" data-title="Ocean Waves" data-src="https://placehold.co/800x500/1e3a8a/e0f2fe?text=Ocean+Waves">
+          <img src="https://placehold.co/400x260/1e3a8a/e0f2fe?text=Ocean+Waves" alt="Ocean Waves" />
+        </button>
+        <button class="thumb" data-title="Forest Trail" data-src="https://placehold.co/800x500/064e3b/a7f3d0?text=Forest+Trail">
+          <img src="https://placehold.co/400x260/064e3b/a7f3d0?text=Forest+Trail" alt="Forest Trail" />
+        </button>
+      </div>
+    </main>
+
+    <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightboxCaption">
+      <button id="closeBtn" class="close" type="button" aria-label="Close lightbox">&times;</button>
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption"></p>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>

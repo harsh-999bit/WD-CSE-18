@@ -1,0 +1,11 @@
+body { margin: 0; font-family: system-ui, sans-serif; background: #f8fafc; color: #0f172a; padding: 2rem 1rem; }
+.container { max-width: 960px; margin: 0 auto; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+.thumb { border: none; padding: 0; background: none; cursor: pointer; border-radius: 0.75rem; overflow: hidden; box-shadow: 0 6px 16px rgba(15,23,42,0.1); }
+.thumb img { display: block; width: 100%; height: auto; transition: transform 0.25s ease; }
+.thumb:hover img { transform: scale(1.04); }
+.lightbox { position: fixed; inset: 0; background: rgba(2,6,23,0.88); display: grid; place-items: center; padding: 1.5rem; }
+.lightbox[hidden] { display: none; }
+.lightbox img { max-width: min(90vw, 800px); max-height: 75vh; border-radius: 0.5rem; }
+.lightbox p { color: #e2e8f0; margin-top: 0.75rem; }
+.close { position: fixed; top: 1rem; right: 1.25rem; font-size: 2rem; background: none; color: #fff; border: none; cursor: pointer; }
