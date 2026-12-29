@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS 02 - Flexbox &amp; Grid Layouts</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="brand">FlexGrid Lab</div>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#flex">Flexbox</a>
+        <a href="#grid">CSS Grid</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section id="flex">
+        <h2>Flexbox Row (space-between)</h2>
+        <div class="flex-row">
+          <div class="card">Flex Item 1</div>
+          <div class="card">Flex Item 2</div>
+          <div class="card">Flex Item 3</div>
+        </div>
+      </section>
+
+      <section id="grid">
+        <h2>CSS Grid (auto-fit responsive columns)</h2>
+        <div class="grid-layout">
+          <div class="grid-item featured">Featured (spans 2 columns on wide screens)</div>
+          <div class="grid-item">Card A</div>
+          <div class="grid-item">Card B</div>
+          <div class="grid-item">Card C</div>
+          <div class="grid-item">Card D</div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
