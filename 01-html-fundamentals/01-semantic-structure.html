@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="HTML5 document structure, semantic elements, headings, links, images, and lists." />
+    <title>01 - Semantic HTML Structure</title>
+  </head>
+  <body>
+    <header>
+      <h1>Web Development Workshop</h1>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#articles">Articles</a></li>
+          <li><a href="#media">Media</a></li>
+          <li><a href="#glossary">Glossary</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="articles">
+        <h2>Semantic Elements &amp; Typography</h2>
+        <article>
+          <h3>Why Semantic HTML Matters</h3>
+          <p>
+            Semantic elements like <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>,
+            <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, and <code>&lt;footer&gt;</code>
+            give meaning to both browsers and assistive technologies.
+          </p>
+          <p>
+            Use <strong>strong</strong> for importance, <em>em</em> for emphasis, and
+            <mark>mark</mark> to highlight key terms.
+          </p>
+          <blockquote cite="https://developer.mozilla.org/">
+            “Write HTML for meaning first, then style with CSS.”
+          </blockquote>
+        </article>
+      </section>
+
+      <section id="media">
+        <h2>Links, Images &amp; Figures</h2>
+        <p>
+          Visit the <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN HTML Guide</a>
+          for full element references.
+        </p>
+        <figure>
+          <img src="https://placehold.co/600x240/1e293b/ffffff?text=Semantic+HTML5" alt="Placeholder diagram showing Semantic HTML5 layout" width="600" height="240" />
+          <figcaption>Figure 1: Always include descriptive <code>alt</code> text and explicit dimensions.</figcaption>
+        </figure>
+      </section>
+
+      <aside id="glossary">
+        <h2>Quick Lists</h2>
+        <h3>Ordered Learning Path</h3>
+        <ol>
+          <li>HTML5 Structure</li>
+          <li>CSS3 Styling &amp; Layout</li>
+          <li>JavaScript Interactivity</li>
+        </ol>
+        <h3>Description List</h3>
+        <dl>
+          <dt>DOM</dt>
+          <dd>Document Object Model representing HTML as a node tree.</dd>
+          <dt>ARIA</dt>
+          <dd>Accessible Rich Internet Applications attributes for screen readers.</dd>
+        </dl>
+      </aside>
+    </main>
+
+    <footer>
+      <p><small>&copy; 2026 WD-CSE-18 Frontend Workshop. Built with pure HTML5.</small></p>
+    </footer>
+  </body>
+</html>
