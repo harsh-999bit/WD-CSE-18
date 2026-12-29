@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind Admin Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-slate-100 text-slate-900">
+    <div class="flex min-h-screen flex-col md:flex-row">
+      <aside class="w-full bg-slate-900 p-6 text-slate-100 md:w-64">
+        <h1 class="text-xl font-bold tracking-tight">PulseAdmin</h1>
+        <nav class="mt-6 flex flex-row gap-2 md:flex-col">
+          <a href="#" class="rounded-lg bg-sky-600 px-3 py-2 text-sm font-medium">Overview</a>
+          <a href="#" class="rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-slate-800">Analytics</a>
+          <a href="#" class="rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-slate-800">Users</a>
+          <a href="#" class="rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-slate-800">Settings</a>
+        </nav>
+      </aside>
+      <main class="flex-1 p-6">
+        <h2 class="text-2xl font-bold">Overview</h2>
+        <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="rounded-xl bg-white p-5 shadow-sm"><p class="text-sm text-slate-500">Revenue</p><p class="mt-1 text-2xl font-bold">$24,800</p></div>
+          <div class="rounded-xl bg-white p-5 shadow-sm"><p class="text-sm text-slate-500">Active Users</p><p class="mt-1 text-2xl font-bold">3,412</p></div>
+          <div class="rounded-xl bg-white p-5 shadow-sm"><p class="text-sm text-slate-500">Conversion</p><p class="mt-1 text-2xl font-bold">4.8%</p></div>
+          <div class="rounded-xl bg-white p-5 shadow-sm"><p class="text-sm text-slate-500">Open Tickets</p><p class="mt-1 text-2xl font-bold">7</p></div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
