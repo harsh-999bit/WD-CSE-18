@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h1>Password Generator</h1>
+      <div class="output-row">
+        <input id="output" type="text" readonly aria-label="Generated password" />
+        <button id="copyBtn" type="button">Copy</button>
+      </div>
+      <label>Length: <strong id="lenVal">16</strong>
+        <input id="length" type="range" min="8" max="32" value="16" />
+      </label>
+      <div class="checks">
+        <label><input id="upper" type="checkbox" checked /> Uppercase</label>
+        <label><input id="numbers" type="checkbox" checked /> Numbers</label>
+        <label><input id="symbols" type="checkbox" checked /> Symbols</label>
+      </div>
+      <button id="genBtn" class="primary" type="button">Generate Password</button>
+      <p id="msg" aria-live="polite"></p>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
