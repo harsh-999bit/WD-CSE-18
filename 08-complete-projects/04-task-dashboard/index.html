@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Management Dashboard</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>Task Management Dashboard</h1>
+        <div class="stats">
+          <div><span id="statTotal">0</span><small>Total</small></div>
+          <div><span id="statActive">0</span><small>Active</small></div>
+          <div><span id="statDone">0</span><small>Done</small></div>
+        </div>
+      </header>
+      <form id="taskForm" class="form">
+        <input id="taskTitle" type="text" placeholder="Add a task..." required />
+        <select id="taskPriority" aria-label="Priority">
+          <option value="low">Low</option>
+          <option value="medium" selected>Medium</option>
+          <option value="high">High</option>
+        </select>
+        <button type="submit">Add Task</button>
+      </form>
+      <div class="filters">
+        <button data-status="all" class="active" type="button">All</button>
+        <button data-status="active" type="button">Active</button>
+        <button data-status="done" type="button">Completed</button>
+      </div>
+      <ul id="taskList"></ul>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
