@@ -1,0 +1,9 @@
+body { margin: 0; font-family: system-ui, sans-serif; background: #f8fafc; min-height: 100vh; display: grid; place-items: center; padding: 1rem; }
+.card { width: 100%; max-width: 400px; background: #fff; padding: 2rem; border-radius: 1rem; box-shadow: 0 10px 25px rgba(15,23,42,0.08); }
+.field { display: grid; gap: 0.35rem; margin-bottom: 1rem; }
+input { padding: 0.65rem; border: 1px solid #cbd5e1; border-radius: 0.5rem; }
+input.invalid { border-color: #dc2626; }
+input.valid { border-color: #16a34a; }
+.error { color: #dc2626; min-height: 1rem; font-size: 0.8rem; }
+button { width: 100%; padding: 0.75rem; background: #2563eb; color: #fff; border: none; border-radius: 0.5rem; font-weight: 600; cursor: pointer; }
+.status { margin-top: 1rem; font-weight: 600; color: #16a34a; text-align: center; }
